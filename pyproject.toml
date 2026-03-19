@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "fastapienv"
+version = "0.1.0"
+description = ""
+authors = ["rsradev <raddy.radev@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.126.0"
+uvicorn = "^0.38.0"
+httpie = "^3.2.4"
+requests = "^2.32.5"
+httpx = "^0.28.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
